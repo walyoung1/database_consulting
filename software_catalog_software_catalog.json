@@ -1,0 +1,93 @@
+[
+  {
+    "id": "CAT-0012345",
+    "name": "Tableau Desktop",
+    "annual_cost": 840,
+    "pool_type": "standard"
+  },
+  {
+    "id": "CAT-0023456",
+    "name": "Tableau Creator",
+    "annual_cost": 1680,
+    "pool_type": "standard"
+  },
+  {
+    "id": "CAT-0034567",
+    "name": "Microsoft Power BI Pro",
+    "annual_cost": 120,
+    "pool_type": "enterprise"
+  },
+  {
+    "id": "CAT-0045678",
+    "name": "Adobe Creative Cloud",
+    "annual_cost": 600,
+    "pool_type": "standard"
+  },
+  {
+    "id": "CAT-0056789",
+    "name": "Salesforce Platform",
+    "annual_cost": 1800,
+    "pool_type": "enterprise"
+  },
+  {
+    "id": "CAT-0067890",
+    "name": "JIRA Software",
+    "annual_cost": 840,
+    "pool_type": "enterprise"
+  },
+  {
+    "id": "CAT-0078901",
+    "name": "Confluence",
+    "annual_cost": 600,
+    "pool_type": "enterprise"
+  },
+  {
+    "id": "CAT-0089012",
+    "name": "Figma Professional",
+    "annual_cost": 144,
+    "pool_type": "standard"
+  },
+  {
+    "id": "CAT-0090123",
+    "name": "Miro Enterprise",
+    "annual_cost": 192,
+    "pool_type": "standard"
+  },
+  {
+    "id": "CAT-0101234",
+    "name": "Slack Enterprise Grid",
+    "annual_cost": 150,
+    "pool_type": "enterprise"
+  },
+  {
+    "id": "CAT-0112345",
+    "name": "Zoom Business",
+    "annual_cost": 199,
+    "pool_type": "enterprise"
+  },
+  {
+    "id": "CAT-0123456",
+    "name": "Microsoft Project",
+    "annual_cost": 360,
+    "pool_type": "standard"
+  },
+  {
+    "id": "CAT-0134567",
+    "name": "Lucidchart Enterprise",
+    "annual_cost": 108,
+    "pool_type": "standard"
+  },
+  {
+    "id": "CAT-0145678",
+    "name": "Alteryx Designer",
+    "annual_cost": 5195,
+    "pool_type": "standard"
+  },
+  {
+    "id": "CAT-0156789",
+    "name": "Power Automate",
+    "annual_cost": 180,
+    "pool_type": "enterprise"
+  }
+]
+

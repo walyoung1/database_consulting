@@ -1,0 +1,98 @@
+[
+  {
+    "id": "MSG00001001",
+    "device_type": "laptop",
+    "model": "Dell Latitude 7430",
+    "age_months": 12,
+    "inventory_status": "available",
+    "location": "New York"
+  },
+  {
+    "id": "MSG00001002",
+    "device_type": "laptop",
+    "model": "Dell Latitude 7430",
+    "age_months": 18,
+    "inventory_status": "available",
+    "location": "New York"
+  },
+  {
+    "id": "MSG00001003",
+    "device_type": "laptop",
+    "model": "MacBook Pro 14",
+    "age_months": 6,
+    "inventory_status": "assigned",
+    "location": "San Francisco"
+  },
+  {
+    "id": "MSG00002001",
+    "device_type": "phone",
+    "model": "iPhone 14",
+    "age_months": 24,
+    "inventory_status": "assigned",
+    "location": "Chicago"
+  },
+  {
+    "id": "MSG00002002",
+    "device_type": "phone",
+    "model": "iPhone 15",
+    "age_months": 8,
+    "inventory_status": "available",
+    "location": "Austin"
+  },
+  {
+    "id": "MSG00002003",
+    "device_type": "phone",
+    "model": "iPhone 15",
+    "age_months": 10,
+    "inventory_status": "available",
+    "location": "Austin"
+  },
+  {
+    "id": "MSG00003001",
+    "device_type": "laptop",
+    "model": "ThinkPad X1 Carbon",
+    "age_months": 36,
+    "inventory_status": "retired",
+    "location": "New York"
+  },
+  {
+    "id": "MSG00003002",
+    "device_type": "laptop",
+    "model": "Dell Latitude 7440",
+    "age_months": 3,
+    "inventory_status": "reserved",
+    "location": "Chicago"
+  },
+  {
+    "id": "MSG00004001",
+    "device_type": "monitor",
+    "model": "Dell Latitude 7430",
+    "age_months": 24,
+    "inventory_status": "available",
+    "location": "New York"
+  },
+  {
+    "id": "MSG00004002",
+    "device_type": "docking_station",
+    "model": "Dell Latitude 7430",
+    "age_months": 18,
+    "inventory_status": "available",
+    "location": "San Francisco"
+  },
+  {
+    "id": "MSG00005001",
+    "device_type": "laptop",
+    "model": "MacBook Pro 16",
+    "age_months": 15,
+    "inventory_status": "in_repair",
+    "location": "San Francisco"
+  },
+  {
+    "id": "MSG00005002",
+    "device_type": "laptop",
+    "model": "Dell Latitude 7440",
+    "age_months": 5,
+    "inventory_status": "available",
+    "location": "Chicago"
+  }
+]

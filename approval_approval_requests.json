@@ -1,0 +1,67 @@
+[
+  {
+    "id": "APR-1000001",
+    "request_type": "software_access",
+    "requester_email": "jane.doe@msg.com",
+    "approver_email": "senior.manager@msg.com",
+    "amount": 1200,
+    "engagement_code": "ENG-0012345"
+  },
+  {
+    "id": "APR-1000002",
+    "request_type": "hardware_replacement",
+    "requester_email": "john.smith@msg.com",
+    "approver_email": "manager@msg.com",
+    "amount": null,
+    "engagement_code": "ENG-0067890"
+  },
+  {
+    "id": "APR-1000003",
+    "request_type": "client_access",
+    "requester_email": "alice.jones@msg.com",
+    "approver_email": "partner@msg.com",
+    "amount": null,
+    "engagement_code": "ENG-0012345"
+  },
+  {
+    "id": "APR-1000004",
+    "request_type": "training_cost",
+    "requester_email": "bob.wilson@msg.com",
+    "approver_email": "senior.manager@msg.com",
+    "amount": 2500,
+    "engagement_code": null
+  },
+  {
+    "id": "APR-1000005",
+    "request_type": "expense_override",
+    "requester_email": "sarah.miller@msg.com",
+    "approver_email": "manager@msg.com",
+    "amount": 350,
+    "engagement_code": "ENG-0012345"
+  },
+  {
+    "id": "APR-1000006",
+    "request_type": "travel",
+    "requester_email": "mike.brown@msg.com",
+    "approver_email": "senior.manager@msg.com",
+    "amount": 1800,
+    "engagement_code": "ENG-0067890"
+  },
+  {
+    "id": "APR-1000007",
+    "request_type": "document_access",
+    "requester_email": "emily.davis@msg.com",
+    "approver_email": "partner@msg.com",
+    "amount": null,
+    "engagement_code": "ENG-0012345"
+  },
+  {
+    "id": "APR-1000008",
+    "request_type": "training_engagement_coordination",
+    "requester_email": "david.garcia@msg.com",
+    "approver_email": "senior.manager@msg.com",
+    "amount": null,
+    "engagement_code": "ENG-0012345"
+  }
+]
+
